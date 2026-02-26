@@ -1,0 +1,8 @@
+.env
+logs/
+plugins/
+airflow.db
+airflow-webserver.pid
+__pycache__/
+.DS_Store
+*.pyc
